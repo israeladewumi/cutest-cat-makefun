@@ -1,8 +1,8 @@
 # A Tiny Hello at Golden Hour
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-Cutest%20Cat%20Photo%20Contest-ff69b4)](https://make.fun/bounty/u-mfnakmal-cutest-cat-photo-contest-a8f65d39)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![GitHub repo](https://img.shields.io/badge/GitHub-israeladewumi%2Fcutest--cat--makefun-blue)](https://github.com/israeladewumi/cutest-cat-makefun)
+[![make.fun · u-mfnakmal-cutest-cat-photo-contest-a8f65d39](https://make.fun/badge/u-mfnakmal-cutest-cat-photo-contest-a8f65d39.svg)](https://make.fun/bounty/u-mfnakmal-cutest-cat-photo-contest-a8f65d39?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-cutest-cat-photo-contest-a8f65d39)
+[![rank](https://make.fun/badge/u-mfnakmal-cutest-cat-photo-contest-a8f65d39/israeladewumi/cutest-cat-makefun/rank.svg)](https://make.fun/bounty/u-mfnakmal-cutest-cat-photo-contest-a8f65d39/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-cutest-cat-photo-contest-a8f65d39)
+[![reward](https://make.fun/badge/u-mfnakmal-cutest-cat-photo-contest-a8f65d39/israeladewumi/cutest-cat-makefun/reward.svg)](https://make.fun/bounty/u-mfnakmal-cutest-cat-photo-contest-a8f65d39?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-cutest-cat-photo-contest-a8f65d39)
 
 An entry for the make.fun Cutest Cat Photo Contest.
 
